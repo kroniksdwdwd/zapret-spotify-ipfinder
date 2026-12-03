@@ -3,18 +3,6 @@ chcp 65001 >nul
 setlocal EnableExtensions EnableDelayedExpansion
 title Spotify IP
 
-rem ============================================================
-rem  Простая версия. Один файл.
-rem  - берёт IP из ips.txt (резерв, ничего не удаляет)
-rem  - добавляет IP из интернет-списков
-rem  - полностью проверяет все найденные IP
-rem  - все рабочие IP пишет в ips.txt и results.txt
-rem  - показывает пинг и даёт выбрать IP для hosts
-rem
-rem  Двойной щелчок = найти, показать меню и обновить hosts
-rem  check_spotify.bat check = только проверить, ничего не менять
-rem ============================================================
-
 set "DIR=%~dp0"
 set "IPS=%DIR%ips.txt"
 set "HOSTS=%SystemRoot%\System32\drivers\etc\hosts"
